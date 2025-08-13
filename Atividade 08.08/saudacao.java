@@ -12,5 +12,7 @@ public class saudacao {
         String nome = scanner.nextLine();
 
         System.out.println("Bom dia, " + nome + "!");
+
+        scanner.close();
     }
 }
